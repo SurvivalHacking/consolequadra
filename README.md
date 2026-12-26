@@ -63,6 +63,7 @@ https://davidegatti.altervista.org/installaEsp32.php?progetto=ConsoleQuadra
 * 10/09/2026 V1.4: ZUMA e DRAGON: la catena di palline non si spezza più dopo un'eliminazione (la pallina nuova nasce attaccata alla coda, non più a posizione 0 fissa).
 
 * 26/12/2026 V1.5
+
 PROBLEMI RISOLTI
 - Meteo: alcune città italiane venivano scambiate con città estere
 - Meteo: temperature ora arrotondate correttamente
@@ -71,7 +72,8 @@ PROBLEMI RISOLTI
 - Scritte scorrevoli: passo più regolare
 - Scritta di avvio: la matrice non si spegne più a ogni passo
 - Orologio: eliminato il ridisegno continuo con alternanza spenta
- NOVITÀ
+
+NOVITÀ
 - Previsioni dei 5 giorni sulla matrice, con icone animate,temperatura massima e minima
 - Menu OROLOGI: interruttori per meteo e previsioni 5 giorni, con durata regolabile per ogni giorno (2-20 secondi)
 - Nuovo orologio Flip+Giorno, con cifre che si ribaltano
